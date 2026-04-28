@@ -18,4 +18,4 @@ This task focuses on identifying "Complex Problems"—challenges that cannot be 
 * **Word Document:** A detailed table justifying the complexity of each identified domain.
 
 ### File Link
-[View the Complex Problem Table](./CTDT_Task02_Complex_Problem_Table.docx)
+[View the Complex Problem Table](CTDT_Task02_Complex_Problem_Table.docx..pdf)
